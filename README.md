@@ -2,9 +2,7 @@
 
 **AI Product Manager · Builder · Researcher**
 
-简体中文 | [English](README.en.md)
-
-寇丹，一个拥有计算机专业背景的 AI 产品经理。
+candy，一个拥有计算机专业背景的 AI 产品经理。
 
 从建筑数字化到企业级人工智能，从软件设计开发到产品建设、产业研究与运营，我一直在探索一个问题：
 
